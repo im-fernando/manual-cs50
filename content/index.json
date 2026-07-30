@@ -1,0 +1,121 @@
+{
+  "$comment": "Estrutura do índice, independente de idioma. Os textos (título/resumo) vêm do front matter de cada página em content/pages/<idioma>/.",
+  "headers": [
+    {
+      "id": "assert.h",
+      "entries": [
+        { "slug": "assert", "section": 3 }
+      ]
+    },
+    {
+      "id": "cs50.h",
+      "entries": [
+        { "slug": "get_char", "section": 3, "frequent": true },
+        { "slug": "get_double", "section": 3, "frequent": true },
+        { "slug": "get_float", "section": 3, "frequent": true },
+        { "slug": "get_int", "section": 3, "frequent": true },
+        { "slug": "get_long", "section": 3, "frequent": true },
+        { "slug": "get_string", "section": 3, "frequent": true }
+      ]
+    },
+    {
+      "id": "ctype.h",
+      "entries": [
+        { "slug": "isalnum", "section": 3, "frequent": true },
+        { "slug": "isalpha", "section": 3, "frequent": true },
+        { "slug": "isblank", "section": 3, "frequent": true },
+        { "slug": "isdigit", "section": 3, "frequent": true },
+        { "slug": "islower", "section": 3, "frequent": true },
+        { "slug": "isprint", "section": 3 },
+        { "slug": "ispunct", "section": 3, "frequent": true },
+        { "slug": "isspace", "section": 3, "frequent": true },
+        { "slug": "isupper", "section": 3, "frequent": true },
+        { "slug": "isxdigit", "section": 3 },
+        { "slug": "tolower", "section": 3, "frequent": true },
+        { "slug": "toupper", "section": 3, "frequent": true }
+      ]
+    },
+    {
+      "id": "math.h",
+      "entries": [
+        { "slug": "ceil", "section": 3, "frequent": true },
+        { "slug": "fabs", "section": 3 },
+        { "slug": "floor", "section": 3, "frequent": true },
+        { "slug": "fmax", "section": 3 },
+        { "slug": "fmin", "section": 3 },
+        { "slug": "log2", "section": 3, "frequent": true },
+        { "slug": "pow", "section": 3, "frequent": true },
+        { "slug": "round", "section": 3, "frequent": true },
+        { "slug": "sqrt", "section": 3, "frequent": true }
+      ]
+    },
+    {
+      "id": "stdio.h",
+      "entries": [
+        { "slug": "fclose", "section": 3, "frequent": true },
+        { "slug": "fgets", "section": 3 },
+        { "slug": "fopen", "section": 3, "frequent": true },
+        { "slug": "fprintf", "section": 3, "frequent": true },
+        { "slug": "fread", "section": 3, "frequent": true },
+        { "slug": "fscanf", "section": 3, "frequent": true },
+        { "slug": "fwrite", "section": 3, "frequent": true },
+        { "slug": "getchar", "section": 3 },
+        { "slug": "printf", "section": 3, "frequent": true },
+        { "slug": "putchar", "section": 3 },
+        { "slug": "puts", "section": 3 },
+        { "slug": "scanf", "section": 3, "frequent": true },
+        { "slug": "sprintf", "section": 3, "frequent": true }
+      ]
+    },
+    {
+      "id": "stdlib.h",
+      "entries": [
+        { "slug": "atof", "section": 3, "frequent": true },
+        { "slug": "atoi", "section": 3, "frequent": true },
+        { "slug": "atol", "section": 3, "frequent": true },
+        { "slug": "calloc", "section": 3 },
+        { "slug": "exit", "section": 3 },
+        { "slug": "free", "section": 3, "frequent": true },
+        { "slug": "malloc", "section": 3, "frequent": true },
+        { "slug": "rand", "section": 3 },
+        { "slug": "random", "section": 3, "frequent": true },
+        { "slug": "realloc", "section": 3, "frequent": true },
+        { "slug": "srand", "section": 3 },
+        { "slug": "srandom", "section": 3, "frequent": true }
+      ]
+    },
+    {
+      "id": "string.h",
+      "entries": [
+        { "slug": "memcpy", "section": 3 },
+        { "slug": "memset", "section": 3 },
+        { "slug": "strcasestr", "section": 3, "frequent": true },
+        { "slug": "strcat", "section": 3 },
+        { "slug": "strchr", "section": 3 },
+        { "slug": "strcmp", "section": 3, "frequent": true },
+        { "slug": "strcpy", "section": 3, "frequent": true },
+        { "slug": "strlen", "section": 3, "frequent": true },
+        { "slug": "strncmp", "section": 3 },
+        { "slug": "strstr", "section": 3, "frequent": true }
+      ]
+    },
+    {
+      "id": "strings.h",
+      "entries": [
+        { "slug": "strcasecmp", "section": 3, "frequent": true }
+      ]
+    },
+    {
+      "id": "time.h",
+      "entries": [
+        { "slug": "time", "section": 2, "frequent": true }
+      ]
+    },
+    {
+      "id": "unistd.h",
+      "entries": [
+        { "slug": "sleep", "section": 3 }
+      ]
+    }
+  ]
+}
