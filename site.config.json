@@ -1,9 +1,11 @@
 {
   "$comment": "Para publicar um novo idioma, crie i18n/<idioma>.json + content/pages/<idioma>/ e acrescente o código aqui em locales.",
   "defaultLocale": "pt",
-  "locales": ["pt"],
+  "locales": [
+    "pt"
+  ],
   "fallbackLocale": "pt",
   "upstream": "https://manual.cs50.io/",
-  "basePath": "",
+  "basePath": "/manual-cs50",
   "outDir": "site"
 }

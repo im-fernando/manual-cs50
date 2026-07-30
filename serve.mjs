@@ -26,7 +26,15 @@ const exists = async (p) => {
 };
 
 createServer(async (req, res) => {
-    const requested = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
+    let requested = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
+
+    // Em produção o site pode ficar em um subcaminho (GitHub Pages, por exemplo);
+    // aqui esse prefixo é removido para a pré-visualização funcionar igual.
+    const base = (config.basePath || '').replace(/\/$/, '');
+    if (base && requested.startsWith(base)) {
+        requested = requested.slice(base.length) || '/';
+    }
+
     let file = path.join(outDir, requested);
 
     // URLs sem extensão (/pt/3/printf) servem o index.html da pasta.

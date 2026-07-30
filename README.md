@@ -1,46 +1,78 @@
+<div align="center">
+
 # Manual do CS50
 
-Tradução para o português das páginas de manual usadas no CS50 — biblioteca padrão de C,
-biblioteca C POSIX e CS50 Library — no mesmo formato e com o mesmo visual do
-[manual.cs50.io](https://manual.cs50.io/).
+**As páginas de manual do C que o CS50 usa, em português.**
 
-O site é estático: um script Node lê o conteúdo em Markdown e gera HTML puro, sem
-JavaScript de framework. A estrutura é multi-idioma desde o começo; por ora só o português
-está publicado.
+[Ver o site](https://im-fernando.github.io/manual-cs50/) ·
+[Como contribuir](#como-contribuir) ·
+[Manual original](https://manual.cs50.io/)
+
+[![Publicar no GitHub Pages](https://github.com/im-fernando/manual-cs50/actions/workflows/pages.yml/badge.svg)](https://github.com/im-fernando/manual-cs50/actions/workflows/pages.yml)
+[![Código: MIT](https://img.shields.io/badge/c%C3%B3digo-MIT-blue)](LICENSE)
+[![Conteúdo: CC BY-NC-SA 4.0](https://img.shields.io/badge/conte%C3%BAdo-CC%20BY--NC--SA%204.0-lightgrey)](LICENSE)
+
+</div>
+
+---
+
+Quem faz CS50 passa o curso inteiro consultando o [manual.cs50.io](https://manual.cs50.io/)
+para lembrar o que `malloc` devolve ou qual código do `printf` serve para um `long`. Só que
+tudo lá está em inglês, e aprender ponteiro já é difícil o bastante sem o idioma no meio do
+caminho.
+
+Este projeto é a mesma ideia, em português: explicação curta e direta primeiro, jargão
+depois, com exemplos que compilam.
+
+```
+strlen - calcular o comprimento de uma string
+
+DESCRIÇÃO
+Esta função conta quantos caracteres existem em s, sem contar
+o \0 que marca o fim da string.
+```
+
+## O que já tem
+
+- **66 páginas** de manual escritas em português — as 46 marcadas como "usadas com
+  frequência no CS50" no manual original, mais funções vizinhas que aparecem nos problem
+  sets (`calloc`, `memcpy`, `fgets`, `exit`, `assert`, `strchr`…).
+- **Busca instantânea** e o mesmo filtro de "usadas com frequência no CS50".
+- **Dois níveis de detalhe** por seção, como o "less/more comfortable" do original.
+- **Tema claro e escuro**, seguindo o sistema.
+- **Site estático puro**: sem framework, sem rastreio, sem dependência externa em tempo de
+  execução. São ~10 KB de CSS e ~4 KB de JavaScript.
+- **Pronto para outros idiomas**: interface e conteúdo separados, com fallback e relatório
+  de cobertura.
 
 ## Como rodar
 
 ```sh
+git clone https://github.com/im-fernando/manual-cs50.git
+cd manual-cs50
 npm install
-npm run dev      # gera o site e sobe em http://localhost:8000/pt/
+npm run dev
 ```
 
-Outros comandos:
+Pronto: <http://localhost:8000/pt/>.
 
-```sh
-npm run build    # gera apenas, em site/
-npm run serve    # serve o que já foi gerado
-```
+| Comando | O que faz |
+| --- | --- |
+| `npm run build` | gera o site em `site/` |
+| `npm run dev` | gera e sobe um servidor local |
+| `npm run serve` | só sobe o servidor, sem gerar |
 
-Para publicar, jogue a pasta `site/` em qualquer hospedagem estática (GitHub Pages,
-Vercel, Netlify, Cloudflare Pages). Se o site ficar em um subcaminho, ajuste `basePath` em
-`site.config.json`.
+Cada `npm run build` termina informando a cobertura da tradução de cada idioma.
 
-## Estrutura
+## Como contribuir
 
-```
-site.config.json          idiomas publicados, idioma padrão, base path
-i18n/<idioma>.json        textos da interface (menu, busca, títulos de seção…)
-content/index.json        índice: quais funções existem e sob qual cabeçalho
-content/pages/<idioma>/   uma página de manual por arquivo .md
-src/assets/               CSS, JavaScript e favicon
-build.mjs                 gerador
-site/                     resultado (não versionado)
-```
+Toda ajuda cabe: corrigir um erro de português, melhorar uma explicação confusa, escrever
+uma página que falta ou traduzir a interface para outro idioma. Abra uma issue contando o
+que pretende fazer, ou já mande o pull request.
 
-## Como escrever uma página
+### Escrever uma página
 
-Cada página é um Markdown com front matter:
+Cada página é um Markdown em `content/pages/pt/`:
 
 ```markdown
 ---
@@ -60,17 +92,18 @@ strlen - calcular o comprimento de uma `string`
 Esta função conta quantos caracteres existem em `s`…
 ```
 
-Detalhes que valem conhecer:
+Depois é só acrescentar a função em `content/index.json`, sob o cabeçalho dela.
 
-- **`# @nome-da-seção`** vira o título traduzido correspondente do arquivo de idioma
-  (`section.name` → `NOME`, `section.description` → `DESCRIÇÃO`…). A âncora do link
-  (`#name`) é a mesma em todos os idiomas, então links entre traduções continuam valendo.
-- **`[texto](man:printf)`** cria link para outra página do manual, na mesma seção;
-  `man:2/time` aponta para outra seção. O idioma entra na URL sozinho.
-- **`[char *](tip:Pense nisso como uma string.)`** cria aquele balãozinho de ajuda que o
-  manual original usa.
-- **`seeAlso`** no front matter gera a seção VEJA TAMBÉM; não precisa escrevê-la à mão.
-- **Dois níveis de detalhe**, como o "less/more comfortable" do original:
+Recursos que valem conhecer:
+
+- **`# @nome-da-seção`** vira o título traduzido do arquivo de idioma (`section.name` →
+  NOME). A âncora (`#name`) é a mesma em todos os idiomas, então link entre traduções
+  continua valendo.
+- **`[texto](man:printf)`** liga para outra página do manual (`man:2/time` para outra
+  seção). O idioma entra na URL sozinho.
+- **`[char *](tip:Pense nisso como uma string.)`** cria o balãozinho de ajuda.
+- **`seeAlso`** no front matter gera a seção VEJA TAMBÉM.
+- **Dois níveis de detalhe**, quando a explicação simples não conta a história toda:
 
   ```markdown
   ::: simples
@@ -81,34 +114,40 @@ Detalhes que valem conhecer:
   :::
   ```
 
-  Cada seção que tiver os dois níveis ganha seu próprio interruptor, como no manual
-  original; a escolha vale para a página inteira e fica guardada no navegador.
-- Blocos de código marcados com ```` ```c ```` ganham realce de sintaxe no próprio build.
+- Blocos ```` ```c ```` ganham realce de sintaxe na hora do build.
 
-## Como acrescentar um idioma
+### Traduzir para outro idioma
 
 1. Copie `i18n/pt.json` para `i18n/<idioma>.json` e traduza os valores (as chaves ficam
-   como estão; `{query}`, `{link}` e afins são marcadores substituídos em tempo de
-   execução).
-2. Crie `content/pages/<idioma>/` e traduza os arquivos `.md`. Não precisa traduzir todos
-   de uma vez.
+   como estão; `{query}` e `{link}` são marcadores substituídos em tempo de execução).
+2. Crie `content/pages/<idioma>/` e vá traduzindo as páginas — não precisa ser tudo de uma
+   vez.
 3. Acrescente o código do idioma em `locales`, no `site.config.json`.
 
-Páginas que ainda não existirem no novo idioma caem automaticamente para o idioma de
-`fallbackLocale` e mostram um aviso de "ainda não traduzida". Ao rodar `npm run build`, o
-script informa a cobertura de cada idioma. Com dois ou mais idiomas publicados, um seletor
-aparece na barra superior, e quem chega em `/` é encaminhado para o idioma do navegador.
+Página que ainda não existir no idioma novo cai no idioma de fallback com um aviso. Com
+dois ou mais idiomas publicados, um seletor aparece na barra superior e quem chega em `/` é
+encaminhado para o idioma do navegador.
 
-## Cobertura
+## Estrutura
 
-66 páginas: as 46 marcadas como "usadas com frequência no CS50" no manual original, mais
-funções vizinhas que costumam aparecer nos problem sets (`calloc`, `memcpy`, `memset`,
-`fgets`, `getchar`, `putchar`, `puts`, `exit`, `assert`, `sleep`, `strchr`, `strcat`,
-`strncmp`, `fabs`, `fmax`, `fmin`, `isprint`, `isxdigit`, `rand`, `srand`).
+```
+site.config.json          idiomas publicados, idioma padrão, base path
+i18n/<idioma>.json        textos da interface
+content/index.json        índice: quais funções existem e sob qual cabeçalho
+content/pages/<idioma>/   uma página de manual por arquivo .md
+src/assets/               CSS, JavaScript e favicon
+build.mjs                 gerador
+```
 
-## Créditos e licença
+O deploy é automático: todo push em `main` dispara o workflow que gera o site e publica no
+GitHub Pages.
 
-Projeto independente, sem vínculo com a Universidade Harvard nem com o CS50. O manual
-original é o [manual.cs50.io](https://manual.cs50.io/); os textos daqui foram escritos em
-português especificamente para este projeto, e não são uma cópia traduzida do original.
-Conteúdo sob [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br).
+## Licenças e créditos
+
+Código sob [MIT](LICENSE); conteúdo sob
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br).
+
+Projeto independente, sem vínculo com a Universidade Harvard nem com o CS50. A organização
+e a apresentação se inspiram no [manual.cs50.io](https://manual.cs50.io/); os textos em
+português foram escritos para este projeto. "CS50" é marca da Universidade Harvard, citada
+aqui apenas para identificar o curso a que o material se refere.
