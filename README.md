@@ -81,7 +81,8 @@ Detalhes que valem conhecer:
   :::
   ```
 
-  O botão "mostrar detalhes completos" só aparece nas páginas que têm os dois níveis.
+  Cada seção que tiver os dois níveis ganha seu próprio interruptor, como no manual
+  original; a escolha vale para a página inteira e fica guardada no navegador.
 - Blocos de código marcados com ```` ```c ```` ganham realce de sintaxe no próprio build.
 
 ## Como acrescentar um idioma
