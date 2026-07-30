@@ -1,0 +1,40 @@
+{
+  "$comment": "Strings da interface em português (Brasil). Copie este arquivo para criar um novo idioma.",
+  "locale.name": "Português",
+  "locale.htmlLang": "pt-BR",
+  "locale.dir": "ltr",
+
+  "site.title": "Manual do CS50",
+  "site.tagline": "Páginas de manual da biblioteca padrão de C, da biblioteca C POSIX e da CS50 Library para {lessComfortable}.",
+  "site.lessComfortable": "quem está começando",
+  "site.lessComfortablePopover": "Tipo você!",
+  "site.description": "Páginas de manual, em português, da biblioteca padrão de C, da biblioteca C POSIX e da CS50 Library.",
+
+  "search.placeholder": "Buscar",
+  "search.label": "Buscar funções",
+  "filter.frequent": "usadas com frequência no CS50",
+  "filter.noResults": "Nenhuma função encontrada para “{query}”.",
+
+  "detail.toggleLabel": "quem está começando",
+
+  "language.label": "Idioma",
+
+  "page.untranslatedTitle": "Ainda não traduzida",
+  "page.untranslatedBody": "Esta página ainda não está disponível em {language}. Mostrando a versão em {fallback}. {contribute}",
+  "page.contribute": "Quer ajudar a traduzir?",
+
+  "section.name": "NOME",
+  "section.synopsis": "SINOPSE",
+  "section.description": "DESCRIÇÃO",
+  "section.return-value": "VALOR DE RETORNO",
+  "section.example": "EXEMPLO",
+  "section.examples": "EXEMPLOS",
+  "section.notes": "OBSERVAÇÕES",
+  "section.caveats": "ATENÇÃO",
+  "section.errors": "ERROS",
+  "section.see-also": "VEJA TAMBÉM",
+
+  "footer.unofficial": "Tradução não oficial e independente, feita pela comunidade. Não é mantida pela Harvard nem pelo CS50.",
+  "footer.original": "Manual original: {link}",
+  "footer.license": "Conteúdo desta tradução sob CC BY-NC-SA 4.0."
+}

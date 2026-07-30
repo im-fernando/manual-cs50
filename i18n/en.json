@@ -1,0 +1,40 @@
+{
+  "$comment": "Interface strings in English.",
+  "locale.name": "English",
+  "locale.htmlLang": "en",
+  "locale.dir": "ltr",
+
+  "site.title": "CS50 Manual",
+  "site.tagline": "Manual pages for the C standard library, the C POSIX library, and the CS50 Library for {lessComfortable}.",
+  "site.lessComfortable": "those less comfortable",
+  "site.lessComfortablePopover": "Like you!",
+  "site.description": "Manual pages for the C standard library, the C POSIX library, and the CS50 Library.",
+
+  "search.placeholder": "Search",
+  "search.label": "Search functions",
+  "filter.frequent": "frequently used in CS50",
+  "filter.noResults": "No function matches “{query}”.",
+
+  "detail.toggleLabel": "those less comfortable",
+
+  "language.label": "Language",
+
+  "page.untranslatedTitle": "Not translated yet",
+  "page.untranslatedBody": "This page is not available in {language} yet. Showing the {fallback} version. {contribute}",
+  "page.contribute": "Want to help translate it?",
+
+  "section.name": "NAME",
+  "section.synopsis": "SYNOPSIS",
+  "section.description": "DESCRIPTION",
+  "section.return-value": "RETURN VALUE",
+  "section.example": "EXAMPLE",
+  "section.examples": "EXAMPLES",
+  "section.notes": "NOTES",
+  "section.caveats": "CAVEATS",
+  "section.errors": "ERRORS",
+  "section.see-also": "SEE ALSO",
+
+  "footer.unofficial": "Unofficial, independent community translation. Not maintained by Harvard or CS50.",
+  "footer.original": "Original manual: {link}",
+  "footer.license": "Content of this translation under CC BY-NC-SA 4.0."
+}
