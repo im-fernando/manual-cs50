@@ -59,6 +59,10 @@
           "frequent": true
         },
         {
+          "slug": "isascii",
+          "section": 3
+        },
+        {
           "slug": "isblank",
           "section": 3,
           "frequent": true
@@ -105,6 +109,10 @@
           "section": 3
         },
         {
+          "slug": "toascii",
+          "section": 3
+        },
+        {
           "slug": "tolower",
           "section": 3,
           "frequent": true
@@ -117,16 +125,53 @@
       ]
     },
     {
+      "id": "dirent.h",
+      "entries": [
+        {
+          "slug": "closedir",
+          "section": 3
+        },
+        {
+          "slug": "opendir",
+          "section": 3
+        },
+        {
+          "slug": "readdir",
+          "section": 3
+        }
+      ]
+    },
+    {
       "id": "math.h",
       "entries": [
         {
+          "slug": "acos",
+          "section": 3
+        },
+        {
+          "slug": "asin",
+          "section": 3
+        },
+        {
+          "slug": "atan",
+          "section": 3
+        },
+        {
           "slug": "atan2",
+          "section": 3
+        },
+        {
+          "slug": "cbrt",
           "section": 3
         },
         {
           "slug": "ceil",
           "section": 3,
           "frequent": true
+        },
+        {
+          "slug": "copysign",
+          "section": 3
         },
         {
           "slug": "cos",
@@ -162,6 +207,14 @@
           "section": 3
         },
         {
+          "slug": "isinf",
+          "section": 3
+        },
+        {
+          "slug": "isnan",
+          "section": 3
+        },
+        {
           "slug": "log",
           "section": 3
         },
@@ -175,9 +228,21 @@
           "frequent": true
         },
         {
+          "slug": "lround",
+          "section": 3
+        },
+        {
+          "slug": "modf",
+          "section": 3
+        },
+        {
           "slug": "pow",
           "section": 3,
           "frequent": true
+        },
+        {
+          "slug": "rint",
+          "section": 3
         },
         {
           "slug": "round",
@@ -204,8 +269,21 @@
       ]
     },
     {
+      "id": "signal.h",
+      "entries": [
+        {
+          "slug": "signal",
+          "section": 2
+        }
+      ]
+    },
+    {
       "id": "stdio.h",
       "entries": [
+        {
+          "slug": "clearerr",
+          "section": 3
+        },
         {
           "slug": "fclose",
           "section": 3,
@@ -213,6 +291,14 @@
         },
         {
           "slug": "feof",
+          "section": 3
+        },
+        {
+          "slug": "ferror",
+          "section": 3
+        },
+        {
+          "slug": "fflush",
           "section": 3
         },
         {
@@ -247,6 +333,10 @@
           "frequent": true
         },
         {
+          "slug": "freopen",
+          "section": 3
+        },
+        {
           "slug": "fscanf",
           "section": 3,
           "frequent": true
@@ -263,6 +353,10 @@
           "slug": "fwrite",
           "section": 3,
           "frequent": true
+        },
+        {
+          "slug": "getc",
+          "section": 3
         },
         {
           "slug": "getchar",
@@ -282,6 +376,10 @@
           "frequent": true
         },
         {
+          "slug": "putc",
+          "section": 3
+        },
+        {
           "slug": "putchar",
           "section": 3
         },
@@ -292,6 +390,10 @@
         {
           "slug": "remove",
           "section": 3
+        },
+        {
+          "slug": "rename",
+          "section": 2
         },
         {
           "slug": "rewind",
@@ -314,6 +416,18 @@
         {
           "slug": "sscanf",
           "section": 3
+        },
+        {
+          "slug": "tmpfile",
+          "section": 3
+        },
+        {
+          "slug": "ungetc",
+          "section": 3
+        },
+        {
+          "slug": "vsnprintf",
+          "section": 3
         }
       ]
     },
@@ -321,7 +435,15 @@
       "id": "stdlib.h",
       "entries": [
         {
+          "slug": "abort",
+          "section": 3
+        },
+        {
           "slug": "abs",
+          "section": 3
+        },
+        {
+          "slug": "atexit",
           "section": 3
         },
         {
@@ -348,6 +470,10 @@
           "section": 3
         },
         {
+          "slug": "div",
+          "section": 3
+        },
+        {
           "slug": "exit",
           "section": 3
         },
@@ -368,6 +494,10 @@
           "slug": "malloc",
           "section": 3,
           "frequent": true
+        },
+        {
+          "slug": "mkstemp",
+          "section": 3
         },
         {
           "slug": "qsort",
@@ -403,12 +533,24 @@
         {
           "slug": "strtol",
           "section": 3
+        },
+        {
+          "slug": "strtoul",
+          "section": 3
+        },
+        {
+          "slug": "system",
+          "section": 3
         }
       ]
     },
     {
       "id": "string.h",
       "entries": [
+        {
+          "slug": "memchr",
+          "section": 3
+        },
         {
           "slug": "memcmp",
           "section": 3
@@ -423,6 +565,10 @@
         },
         {
           "slug": "memset",
+          "section": 3
+        },
+        {
+          "slug": "stpcpy",
           "section": 3
         },
         {
@@ -447,6 +593,10 @@
           "slug": "strcpy",
           "section": 3,
           "frequent": true
+        },
+        {
+          "slug": "strcspn",
+          "section": 3
         },
         {
           "slug": "strdup",
@@ -478,7 +628,19 @@
           "section": 3
         },
         {
+          "slug": "strpbrk",
+          "section": 3
+        },
+        {
           "slug": "strrchr",
+          "section": 3
+        },
+        {
+          "slug": "strsep",
+          "section": 3
+        },
+        {
+          "slug": "strspn",
           "section": 3
         },
         {
@@ -507,14 +669,39 @@
       ]
     },
     {
+      "id": "sys/stat.h",
+      "entries": [
+        {
+          "slug": "mkdir",
+          "section": 2
+        },
+        {
+          "slug": "stat",
+          "section": 2
+        }
+      ]
+    },
+    {
       "id": "time.h",
       "entries": [
+        {
+          "slug": "asctime",
+          "section": 3
+        },
         {
           "slug": "clock",
           "section": 3
         },
         {
+          "slug": "ctime",
+          "section": 3
+        },
+        {
           "slug": "difftime",
+          "section": 3
+        },
+        {
+          "slug": "gmtime",
           "section": 3
         },
         {
@@ -544,8 +731,32 @@
           "section": 2
         },
         {
+          "slug": "chdir",
+          "section": 2
+        },
+        {
+          "slug": "close",
+          "section": 2
+        },
+        {
           "slug": "getcwd",
           "section": 3
+        },
+        {
+          "slug": "getopt",
+          "section": 3
+        },
+        {
+          "slug": "getpid",
+          "section": 2
+        },
+        {
+          "slug": "isatty",
+          "section": 3
+        },
+        {
+          "slug": "read",
+          "section": 2
         },
         {
           "slug": "sleep",
@@ -558,6 +769,10 @@
         {
           "slug": "usleep",
           "section": 3
+        },
+        {
+          "slug": "write",
+          "section": 2
         }
       ]
     }
