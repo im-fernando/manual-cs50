@@ -281,7 +281,71 @@
       "id": "stdio.h",
       "entries": [
         {
+          "slug": "__fbufsize",
+          "section": 3
+        },
+        {
+          "slug": "__flbf",
+          "section": 3
+        },
+        {
+          "slug": "__fpending",
+          "section": 3
+        },
+        {
+          "slug": "__fpurge",
+          "section": 3
+        },
+        {
+          "slug": "__freadable",
+          "section": 3
+        },
+        {
+          "slug": "__freading",
+          "section": 3
+        },
+        {
+          "slug": "__fsetlocking",
+          "section": 3
+        },
+        {
+          "slug": "__fwritable",
+          "section": 3
+        },
+        {
+          "slug": "__fwriting",
+          "section": 3
+        },
+        {
+          "slug": "_flushlbf",
+          "section": 3
+        },
+        {
+          "slug": "addmntent",
+          "section": 3
+        },
+        {
+          "slug": "asprintf",
+          "section": 3
+        },
+        {
           "slug": "clearerr",
+          "section": 3
+        },
+        {
+          "slug": "clearerr_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "ctermid",
+          "section": 3
+        },
+        {
+          "slug": "dprintf",
+          "section": 3
+        },
+        {
+          "slug": "endmntent",
           "section": 3
         },
         {
@@ -290,7 +354,19 @@
           "frequent": true
         },
         {
+          "slug": "fcloseall",
+          "section": 3
+        },
+        {
+          "slug": "fdopen",
+          "section": 3
+        },
+        {
           "slug": "feof",
+          "section": 3
+        },
+        {
+          "slug": "feof_unlocked",
           "section": 3
         },
         {
@@ -298,7 +374,15 @@
           "section": 3
         },
         {
+          "slug": "ferror_unlocked",
+          "section": 3
+        },
+        {
           "slug": "fflush",
+          "section": 3
+        },
+        {
+          "slug": "fflush_unlocked",
           "section": 3
         },
         {
@@ -306,7 +390,55 @@
           "section": 3
         },
         {
+          "slug": "fgetc_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "fgetgrent",
+          "section": 3
+        },
+        {
+          "slug": "fgetpos",
+          "section": 3
+        },
+        {
+          "slug": "fgetpwent",
+          "section": 3
+        },
+        {
           "slug": "fgets",
+          "section": 3
+        },
+        {
+          "slug": "fgets_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "fgetwc",
+          "section": 3
+        },
+        {
+          "slug": "fgetwc_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "fgetws_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "fileno",
+          "section": 3
+        },
+        {
+          "slug": "fileno_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "flockfile",
+          "section": 3
+        },
+        {
+          "slug": "fmemopen",
           "section": 3
         },
         {
@@ -315,12 +447,24 @@
           "frequent": true
         },
         {
+          "slug": "fopencookie",
+          "section": 3
+        },
+        {
           "slug": "fprintf",
           "section": 3,
           "frequent": true
         },
         {
+          "slug": "fpurge",
+          "section": 3
+        },
+        {
           "slug": "fputc",
+          "section": 3
+        },
+        {
+          "slug": "fputc_unlocked",
           "section": 3
         },
         {
@@ -328,9 +472,29 @@
           "section": 3
         },
         {
+          "slug": "fputs_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "fputwc",
+          "section": 3
+        },
+        {
+          "slug": "fputwc_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "fputws_unlocked",
+          "section": 3
+        },
+        {
           "slug": "fread",
           "section": 3,
           "frequent": true
+        },
+        {
+          "slug": "fread_unlocked",
+          "section": 3
         },
         {
           "slug": "freopen",
@@ -346,7 +510,31 @@
           "section": 3
         },
         {
+          "slug": "fseeko",
+          "section": 3
+        },
+        {
+          "slug": "fsetpos",
+          "section": 3
+        },
+        {
           "slug": "ftell",
+          "section": 3
+        },
+        {
+          "slug": "ftello",
+          "section": 3
+        },
+        {
+          "slug": "ftrylockfile",
+          "section": 3
+        },
+        {
+          "slug": "funlockfile",
+          "section": 3
+        },
+        {
+          "slug": "fwprintf",
           "section": 3
         },
         {
@@ -355,7 +543,15 @@
           "frequent": true
         },
         {
+          "slug": "fwrite_unlocked",
+          "section": 3
+        },
+        {
           "slug": "getc",
+          "section": 3
+        },
+        {
+          "slug": "getc_unlocked",
           "section": 3
         },
         {
@@ -363,11 +559,67 @@
           "section": 3
         },
         {
+          "slug": "getchar_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "getdelim",
+          "section": 3
+        },
+        {
           "slug": "getline",
           "section": 3
         },
         {
+          "slug": "getmntent",
+          "section": 3
+        },
+        {
+          "slug": "getmntent_r",
+          "section": 3
+        },
+        {
+          "slug": "gets",
+          "section": 3
+        },
+        {
+          "slug": "getw",
+          "section": 3
+        },
+        {
+          "slug": "getwc",
+          "section": 3
+        },
+        {
+          "slug": "getwc_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "getwchar_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "hasmntopt",
+          "section": 3
+        },
+        {
+          "slug": "open_memstream",
+          "section": 3
+        },
+        {
+          "slug": "open_wmemstream",
+          "section": 3
+        },
+        {
+          "slug": "pclose",
+          "section": 3
+        },
+        {
           "slug": "perror",
+          "section": 3
+        },
+        {
+          "slug": "popen",
           "section": 3
         },
         {
@@ -380,11 +632,39 @@
           "section": 3
         },
         {
+          "slug": "putc_unlocked",
+          "section": 3
+        },
+        {
           "slug": "putchar",
           "section": 3
         },
         {
+          "slug": "putchar_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "putpwent",
+          "section": 3
+        },
+        {
           "slug": "puts",
+          "section": 3
+        },
+        {
+          "slug": "putw",
+          "section": 3
+        },
+        {
+          "slug": "putwc",
+          "section": 3
+        },
+        {
+          "slug": "putwc_unlocked",
+          "section": 3
+        },
+        {
+          "slug": "putwchar_unlocked",
           "section": 3
         },
         {
@@ -396,6 +676,14 @@
           "section": 2
         },
         {
+          "slug": "renameat",
+          "section": 2
+        },
+        {
+          "slug": "renameat2",
+          "section": 2
+        },
+        {
           "slug": "rewind",
           "section": 3
         },
@@ -403,6 +691,26 @@
           "slug": "scanf",
           "section": 3,
           "frequent": true
+        },
+        {
+          "slug": "setbuf",
+          "section": 3
+        },
+        {
+          "slug": "setbuffer",
+          "section": 3
+        },
+        {
+          "slug": "setlinebuf",
+          "section": 3
+        },
+        {
+          "slug": "setmntent",
+          "section": 3
+        },
+        {
+          "slug": "setvbuf",
+          "section": 3
         },
         {
           "slug": "snprintf",
@@ -418,7 +726,51 @@
           "section": 3
         },
         {
+          "slug": "stderr",
+          "section": 3
+        },
+        {
+          "slug": "stdin",
+          "section": 3
+        },
+        {
+          "slug": "stdio",
+          "section": 3
+        },
+        {
+          "slug": "stdio_ext",
+          "section": 3
+        },
+        {
+          "slug": "stdout",
+          "section": 3
+        },
+        {
+          "slug": "swprintf",
+          "section": 3
+        },
+        {
+          "slug": "sys_errlist",
+          "section": 3
+        },
+        {
+          "slug": "sys_nerr",
+          "section": 3
+        },
+        {
+          "slug": "tempnam",
+          "section": 3
+        },
+        {
           "slug": "tmpfile",
+          "section": 3
+        },
+        {
+          "slug": "tmpnam",
+          "section": 3
+        },
+        {
+          "slug": "tmpnam_r",
           "section": 3
         },
         {
@@ -426,7 +778,59 @@
           "section": 3
         },
         {
+          "slug": "unlocked_stdio",
+          "section": 3
+        },
+        {
+          "slug": "vasprintf",
+          "section": 3
+        },
+        {
+          "slug": "vdprintf",
+          "section": 3
+        },
+        {
+          "slug": "vfprintf",
+          "section": 3
+        },
+        {
+          "slug": "vfscanf",
+          "section": 3
+        },
+        {
+          "slug": "vfwprintf",
+          "section": 3
+        },
+        {
+          "slug": "vprintf",
+          "section": 3
+        },
+        {
+          "slug": "vscanf",
+          "section": 3
+        },
+        {
           "slug": "vsnprintf",
+          "section": 3
+        },
+        {
+          "slug": "vsprintf",
+          "section": 3
+        },
+        {
+          "slug": "vsscanf",
+          "section": 3
+        },
+        {
+          "slug": "vswprintf",
+          "section": 3
+        },
+        {
+          "slug": "vwprintf",
+          "section": 3
+        },
+        {
+          "slug": "wprintf",
           "section": 3
         }
       ]
@@ -548,6 +952,14 @@
       "id": "string.h",
       "entries": [
         {
+          "slug": "bstring",
+          "section": 3
+        },
+        {
+          "slug": "memccpy",
+          "section": 3
+        },
+        {
           "slug": "memchr",
           "section": 3
         },
@@ -560,7 +972,23 @@
           "section": 3
         },
         {
+          "slug": "memfrob",
+          "section": 3
+        },
+        {
+          "slug": "memmem",
+          "section": 3
+        },
+        {
           "slug": "memmove",
+          "section": 3
+        },
+        {
+          "slug": "mempcpy",
+          "section": 3
+        },
+        {
+          "slug": "memrchr",
           "section": 3
         },
         {
@@ -568,7 +996,23 @@
           "section": 3
         },
         {
+          "slug": "rawmemchr",
+          "section": 3
+        },
+        {
+          "slug": "sigabbrev_np",
+          "section": 3
+        },
+        {
+          "slug": "sigdescr_np",
+          "section": 3
+        },
+        {
           "slug": "stpcpy",
+          "section": 3
+        },
+        {
+          "slug": "stpncpy",
           "section": 3
         },
         {
@@ -585,9 +1029,17 @@
           "section": 3
         },
         {
+          "slug": "strchrnul",
+          "section": 3
+        },
+        {
           "slug": "strcmp",
           "section": 3,
           "frequent": true
+        },
+        {
+          "slug": "strcoll",
+          "section": 3
         },
         {
           "slug": "strcpy",
@@ -603,7 +1055,31 @@
           "section": 3
         },
         {
+          "slug": "strdupa",
+          "section": 3
+        },
+        {
           "slug": "strerror",
+          "section": 3
+        },
+        {
+          "slug": "strerror_l",
+          "section": 3
+        },
+        {
+          "slug": "strerror_r",
+          "section": 3
+        },
+        {
+          "slug": "strerrordesc_np",
+          "section": 3
+        },
+        {
+          "slug": "strerrorname_np",
+          "section": 3
+        },
+        {
+          "slug": "strfry",
           "section": 3
         },
         {
@@ -628,6 +1104,14 @@
           "section": 3
         },
         {
+          "slug": "strndupa",
+          "section": 3
+        },
+        {
+          "slug": "strnlen",
+          "section": 3
+        },
+        {
           "slug": "strpbrk",
           "section": 3
         },
@@ -637,6 +1121,10 @@
         },
         {
           "slug": "strsep",
+          "section": 3
+        },
+        {
+          "slug": "strsignal",
           "section": 3
         },
         {
@@ -651,6 +1139,26 @@
         {
           "slug": "strtok",
           "section": 3
+        },
+        {
+          "slug": "strtok_r",
+          "section": 3
+        },
+        {
+          "slug": "strverscmp",
+          "section": 3
+        },
+        {
+          "slug": "strxfrm",
+          "section": 3
+        },
+        {
+          "slug": "sys_siglist",
+          "section": 3
+        },
+        {
+          "slug": "wmempcpy",
+          "section": 3
         }
       ]
     },
@@ -658,9 +1166,49 @@
       "id": "strings.h",
       "entries": [
         {
+          "slug": "bcmp",
+          "section": 3
+        },
+        {
+          "slug": "bcopy",
+          "section": 3
+        },
+        {
+          "slug": "bzero",
+          "section": 3
+        },
+        {
+          "slug": "explicit_bzero",
+          "section": 3
+        },
+        {
+          "slug": "ffs",
+          "section": 3
+        },
+        {
+          "slug": "ffsl",
+          "section": 3
+        },
+        {
+          "slug": "ffsll",
+          "section": 3
+        },
+        {
+          "slug": "index",
+          "section": 3
+        },
+        {
+          "slug": "rindex",
+          "section": 3
+        },
+        {
           "slug": "strcasecmp",
           "section": 3,
           "frequent": true
+        },
+        {
+          "slug": "string",
+          "section": 3
         },
         {
           "slug": "strncasecmp",

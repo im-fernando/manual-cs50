@@ -34,10 +34,10 @@ o \0 que marca o fim da string.
 
 ## O que já tem
 
-- **166 páginas** de manual escritas em português — as 46 marcadas como "usadas com
-  frequência no CS50" no manual original, mais 120 funções vizinhas que aparecem nos
-  problem sets, em 13 cabeçalhos (`stdio.h`, `stdlib.h`, `string.h`, `math.h`, `ctype.h`,
-  `time.h`, `unistd.h`, `dirent.h`, `sys/stat.h`, `signal.h`…).
+- **303 páginas** de manual escritas em português, em 13 cabeçalhos. `stdio.h`,
+  `string.h` e `strings.h` estão **completos** — todas as funções que o manual original
+  lista. Os demais (`stdlib.h`, `math.h`, `ctype.h`, `time.h`, `unistd.h`, `dirent.h`,
+  `sys/stat.h`, `signal.h`, `assert.h`, `cs50.h`) trazem o que aparece nos problem sets.
 - **Busca instantânea** e o mesmo filtro de "usadas com frequência no CS50".
 - **Dois níveis de detalhe** por seção, como o "less/more comfortable" do original.
 - **Tema claro e escuro**, seguindo o sistema.
