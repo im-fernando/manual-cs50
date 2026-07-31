@@ -34,9 +34,10 @@ o \0 que marca o fim da string.
 
 ## O que já tem
 
-- **66 páginas** de manual escritas em português — as 46 marcadas como "usadas com
-  frequência no CS50" no manual original, mais funções vizinhas que aparecem nos problem
-  sets (`calloc`, `memcpy`, `fgets`, `exit`, `assert`, `strchr`…).
+- **116 páginas** de manual escritas em português — as 46 marcadas como "usadas com
+  frequência no CS50" no manual original, mais 70 funções vizinhas que aparecem nos
+  problem sets (`calloc`, `memcpy`, `strtok`, `snprintf`, `qsort`, `strtol`, `fseek`,
+  `strftime`…).
 - **Busca instantânea** e o mesmo filtro de "usadas com frequência no CS50".
 - **Dois níveis de detalhe** por seção, como o "less/more comfortable" do original.
 - **Tema claro e escuro**, seguindo o sistema.
